@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Playfair+Display+SC&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    font-size: 12px;
+}
+h1{
+    background-color: #FFF2DE;
+    font-size: 2.5em;
+    padding: 23px 96px;
+    font-weight: 500;
+}
+.steps{
+    display: grid;
+    grid-template-rows: repeat(2,1fr);
+    grid-template-columns: repeat(3,1fr);
+    width: calc(100vw - 256px);
+    grid-template-areas: 'a b c'
+    'd e e';
+    background: #909090;
+    gap: 1px;
+    margin: 64px 128px;
+    box-shadow: 0 4px 20px 0 #0000001A;
+    border-radius: 30px;
+    
+
+    
+}
+.steps article{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    padding: 28px 80px;
+    text-align: center;
+    gap: 15px
+
+}
+.steps img{
+    width: 10px;
+    height: 10px;
+    margin-left: 11px;
+    color: green
+}
+.steps a{
+    text-decoration: none;
+    color:#000000B2;
+    margin-top: 52px;
+    
+}
+.steps p, h3{
+    font-size: 1.5em;
+    
+
+}
+.steps h3{
+    margin-top: 80px;
+    font-weight: 700;
+}
+
+.step1 { grid-area: a; }
+.step2 { grid-area: b; }
+.step3 { grid-area: c; }
+.step4 { grid-area: d; }
+.step5 { grid-area: e; }
